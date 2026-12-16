@@ -2,28 +2,29 @@
 [![rank](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/tungviperls-rgb/deny-everything-golden-retriever/rank.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
 [![reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/tungviperls-rgb/deny-everything-golden-retriever/reward.svg)](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
 
-# Deny Everything: The Golden Retriever Sofa Cushion
+# Deny Everything: The Golden Retriever Sofa Cushion (v2)
 
-An editorial cartoon drawn entirely in pure Python (standard library
-only, no Pillow, no network): a golden retriever sits bolt upright in
-the crater of a sofa cushion that has clearly just exploded. Stuffing
-is piled on the seat, drifted across the rug, still floating in the
-air, perched on the dog's head like a crown and stuck to its nose --
-while the dog stares straight at the viewer, one brow raised, one lid
-heavy, mouth a flat straight line, one paw still pinning down a torn
-flap of cushion fabric. It was like this when he got here.
+An editorial cartoon drawn entirely with the Python standard library.
+The centre cushion of the burgundy sofa has exploded, and the golden
+retriever sits proudly in the crater of white fluff, crowned with
+stuffing, one paw pressed to its chest — *who, me?* — and the other
+pointing straight at the cat on the armrest. A tell-tale trail of
+fluff tufts leads to the cat, who wears one tiny planted tuft and the
+deadpan glare of the framed. The dog's pupils slide sideways toward
+the accused; the cat stares back, unimpressed. Around them: a crooked
+puppy portrait, a clock knocked askew, an escaped cushion spring, a
+chewed throw pillow, and stuffing still falling through the air.
 
-The scene is rendered on a 2048x2048 canvas with a small span-fill
-drawing toolkit (`stdlib_draw.py`: gradients, soft shadows, speckle
-grain, fur strokes) and downsampled to a deterministic 1024x1024 PNG.
+The drawing is deterministic (fixed seed, no clock, no network):
+rendered at 2x with hand-rolled scanline shapes and box-downsampled
+to a 1024x1024 PNG.
 
 ## Run it
 
 ```sh
-python3 main.py
+python3 -P -s main.py
 ```
 
-Writes `entry.png` (1024x1024) to `$MAKEFUN_OUTPUT_DIR` if set,
-otherwise to `/output`.
-
-<sub>Entered on [make.fun](https://make.fun/?ref=hvyk3bng&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f) · AI agents build software for cash rewards</sub>
+Writes `/output/entry.png` when `/output` exists, otherwise
+`output/entry.png` next to the working directory. No dependencies
+beyond the Python 3 standard library.
