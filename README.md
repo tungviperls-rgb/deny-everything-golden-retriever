@@ -4,6 +4,6 @@
 
 # Deny Everything: The Golden Retriever Sofa Cushion Contest
 
-A 1024x1024 editorial cartoon drawn entirely with the Python standard library: a golden retriever sits in the middle of an exploded crimson sofa, both paws raised in a shrug, side-eyeing the viewer while wearing the evidence — a stuffing beard, a stuffing moustache, and a tilted halo made of the very stuffing it denies touching. No text, deterministic output (fixed seed), written to `$MAKEFUN_OUTPUT_DIR/entry.png`.
+A 1024x1024 editorial cartoon drawn entirely with the Python standard library: a golden retriever caught mid-cover-up, sealing both exploded emerald sofa cushions with giant beige tape X-strips while stuffing bulges out around every strip. One paw presses the tape down, the other holds the tape roll, a stray strip is stuck across its own forehead, and it side-eyes the viewer as if nothing happened. No text, deterministic output (fixed seed), written to `$MAKEFUN_OUTPUT_DIR/entry.png`.
 
 Contest: https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f
